@@ -18,6 +18,7 @@
   // speech sahabat/kerabat untuk acara yang ada resepsi/lamarannya.
   const ADA_AKAD = ['Akad Nikah', 'Akad & Resepsi Nikah'];
   const ADA_RESEPSI = ['Akad & Resepsi Nikah', 'Resepsi Nikah', 'Lamaran'];
+  const BUKAN_LAMARAN = ['Akad Nikah', 'Akad & Resepsi Nikah', 'Resepsi Nikah'];
 
   function mempelai(s) {
     const S = s.toUpperCase();
@@ -122,11 +123,14 @@
         { k: 'mua', label: 'MUA', teks: 'MUA', lebar: 'setengah' },
         { k: 'dokumentasi', label: 'Foto / video (FG/VG)', teks: 'FG/VG', lebar: 'setengah' },
         { k: 'hiburan', label: 'Entertain / sound', teks: 'Entertain/sound', lebar: 'setengah' },
-        { k: 'henna', label: 'Henna art', teks: 'Henna art', lebar: 'setengah' },
+        { k: 'henna', label: 'Henna art', teks: 'Henna art', lebar: 'setengah',
+          untuk: BUKAN_LAMARAN },
         { k: 'seserahan', label: 'Seserahan', teks: 'Seserahan', lebar: 'setengah' },
         { k: 'wcc', label: 'WCC', teks: 'WCC', lebar: 'setengah' },
         { k: 'wo', label: 'WO', teks: 'WO', lebar: 'setengah' },
         { k: 'catering', label: 'Catering', teks: 'Catering' },
+        { k: 'vendor_lain', label: 'Lainnya (opsional)', teks: 'Lainnya',
+          petunjuk: 'Vendor lain, contoh: Souvenir @namavendor' },
       ],
     },
   ];

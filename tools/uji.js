@@ -43,7 +43,7 @@ const contoh = {
     nasihat: 'KH. Abdul Rozak 😊', sahabat: 'Rizky (sahabat CPP)',
     dekorasi: 'Nd Decoration', mua: 'Iniwinibeauty', dokumentasi: 'Magenta photograph.id',
     hiburan: 'Bosscoustic', henna: 'Henna by Rara', seserahan: '', wcc: 'Semaya Moment',
-    wo: 'Semaya WO', catering: 'Dapur Ibu',
+    wo: 'Semaya WO', catering: 'Dapur Ibu', vendor_lain: 'Souvenir @kadokita',
   },
 };
 

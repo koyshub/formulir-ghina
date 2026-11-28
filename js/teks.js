@@ -26,7 +26,8 @@
   function buatTeks(data) {
     const baris = [
       '•••••••••••••••••••━━﷽━━━━━┓',
-      '       List Akad & Sungkeman',
+      // Judul umum untuk semua jenis acara (permintaan Ghina).
+      '         LIST DATA ACARA',
       '┗━━━━━━━━━━•••••••••••••••••••',
     ];
     for (const b of F.BAGIAN) {
