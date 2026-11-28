@@ -1,6 +1,6 @@
-# Formulir List Akad & Sungkeman — GHINA MC EVENTS
+# Formulir List Data Acara — GHINA MC EVENTS
 
-Halaman web untuk klien mengisi data akad & sungkeman. Setelah diisi:
+Halaman web untuk klien mengisi data acara (akad, resepsi, lamaran). Setelah diisi:
 
 1. Klien menekan **Selesai & Kirim**, lalu **Kirim ke WhatsApp**.
 2. WhatsApp terbuka di chat Ghina dengan pesan teks berisi semua data; klien tinggal ketuk Kirim.
